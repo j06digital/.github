@@ -1,2 +1,3 @@
-# .github
-Plantillas y documentación interna de J06 Digital
+# J06 Digital
+
+[View our GitHub profile](profile/README.md)
